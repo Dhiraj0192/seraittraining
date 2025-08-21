@@ -1,0 +1,952 @@
+export const quizzes = {
+  "Python Programming": [
+    // Easy Questions
+    {
+      question: "What is the output of print(2 ** 3)?",
+      options: ["5", "6", "8", "9"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "Which keyword is used to define a function in Python?",
+      options: ["func", "def", "function", "define"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "What is the correct file extension for Python files?",
+      options: [".pyth", ".pt", ".py", ".pyt"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "Which symbol is used for comments in Python?",
+      options: ["#", "//", "<!--", "--"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "What does 'print()' function do in Python?",
+      options: ["Prints documents", "Displays output on screen", "Saves files", "Deletes variables"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "Which data type is immutable in Python?",
+      options: ["List", "Tuple", "Dictionary", "Set"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the output of len([1, 2, 3, [4, 5]])?",
+      options: ["3", "4", "5", "6"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which method is used to add an element to the end of a list?",
+      options: ["add()", "append()", "insert()", "extend()"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the difference between '==' and 'is' operators?",
+      options: ["No difference", "== checks value, is checks identity", "is checks value, == checks identity", "Both are deprecated"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which library is used for data analysis in Python?",
+      options: ["NumPy", "Pandas", "Matplotlib", "All of the above"],
+      answer: 3,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the output of: x = [1, 2, 3]; y = x; y.append(4); print(len(x))?",
+      options: ["3", "4", "Error", "None"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which decorator is used to create a static method in Python?",
+      options: ["@staticmethod", "@classmethod", "@property", "@method"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the time complexity of list.append() operation?",
+      options: ["O(1)", "O(n)", "O(log n)", "O(n^2)"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which of the following is true about Python's GIL (Global Interpreter Lock)?",
+      options: ["Allows true parallelism", "Prevents race conditions in CPython", "Only affects I/O operations", "Is not present in Python 3"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the output of: print(bool([False]))?",
+      options: ["False", "True", "Error", "None"],
+      answer: 1,
+      difficulty: "hard"
+    }
+  ],
+  "Foundation of Web Development": [
+    // Easy Questions
+    {
+      question: "Which language is used to style web pages?",
+      options: ["HTML", "CSS", "Python", "Java"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "What does HTML stand for?",
+      options: ["Hyper Trainer Marking Language", "Hyper Text Markup Language", "Hyper Text Marketing Language", "Hyper Text Markup Leveler"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "Which tag is used for inserting an image in HTML?",
+      options: ["<img>", "<image>", "<src>", "<pic>"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which language is used for web scripting?",
+      options: ["CSS", "HTML", "JavaScript", "Python"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "Which attribute specifies the URL of a hyperlink?",
+      options: ["src", "href", "link", "url"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "Which property is used for background color in CSS?",
+      options: ["color", "background-color", "bgcolor", "background"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the correct CSS syntax for making text bold?",
+      options: ["font-weight: bold;", "text-style: bold;", "font-style: bold;", "text-weight: bold;"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    {
+      question: "Which CSS property controls the spacing between elements?",
+      options: ["spacing", "margin", "padding", "Both margin and padding"],
+      answer: 3,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the difference between <div> and <span> tags?",
+      options: ["No difference", "div is inline, span is block", "div is block, span is inline", "Both are deprecated"],
+      answer: 2,
+      difficulty: "medium"
+    },
+    {
+      question: "Which JavaScript method is used to select an element by ID?",
+      options: ["getElementById()", "getElementByClass()", "querySelector()", "selectById()"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the CSS specificity of '#nav .list li a'?",
+      options: ["0,0,1,3", "0,1,1,2", "1,0,1,2", "0,1,2,1"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which CSS property creates a new stacking context?",
+      options: ["position: relative", "z-index: 1", "opacity: 0.99", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "What is event delegation in JavaScript?",
+      options: ["Assigning events to multiple elements", "Using parent elements to handle child events", "Delaying event execution", "Creating custom events"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which HTTP status code indicates successful creation of a resource?",
+      options: ["200", "201", "204", "301"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the difference between localStorage and sessionStorage?",
+      options: ["No difference", "localStorage persists across browser sessions", "sessionStorage has more storage", "localStorage is more secure"],
+      answer: 1,
+      difficulty: "hard"
+    }
+  ],
+  "Full Stack Web Development": [
+    // Easy Questions
+    {
+      question: "Which of the following is a backend technology?",
+      options: ["React", "Node.js", "HTML", "CSS"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "What does CRUD stand for?",
+      options: ["Create Read Update Delete", "Code Run Update Deploy", "Create Route Update Display", "Configure Read Use Delete"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which database is commonly used with Node.js?",
+      options: ["MongoDB", "Excel", "Photoshop", "Figma"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which framework is used for frontend in MERN stack?",
+      options: ["React", "Vue", "Angular", "Svelte"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "What does API stand for?",
+      options: ["Application Programming Interface", "Advanced Programming Interface", "Application Protocol Interface", "Automated Programming Interface"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "Which command initializes a new Node.js project?",
+      options: ["npm start", "npm init", "node init", "npm install"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which HTTP method is used to retrieve data from a server?",
+      options: ["POST", "GET", "PUT", "DELETE"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is middleware in Express.js?",
+      options: ["Database connection", "Functions that execute during request-response cycle", "Frontend framework", "Testing tool"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which React hook is used for state management?",
+      options: ["useEffect", "useState", "useContext", "useReducer"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the purpose of package.json in Node.js?",
+      options: ["Store database configuration", "Manage project dependencies and metadata", "Configure web server", "Define API routes"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the difference between authentication and authorization?",
+      options: ["No difference", "Authentication verifies identity, authorization grants access", "Authorization verifies identity, authentication grants access", "Both are the same process"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which design pattern is commonly used in React for state management?",
+      options: ["Singleton", "Factory", "Flux/Redux", "Observer"],
+      answer: 2,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the purpose of JWT (JSON Web Token)?",
+      options: ["Database querying", "Secure information transmission", "File compression", "Image processing"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which technique is used to prevent SQL injection attacks?",
+      options: ["Input validation", "Parameterized queries", "Stored procedures", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the difference between Server-Side Rendering (SSR) and Client-Side Rendering (CSR)?",
+      options: ["SSR renders on browser, CSR renders on server", "SSR renders on server, CSR renders on browser", "No difference", "Both render on database"],
+      answer: 1,
+      difficulty: "hard"
+    }
+  ],
+  "Data Analysis With Python": [
+    // Easy Questions
+    {
+      question: "Which library is used for data manipulation in Python?",
+      options: ["NumPy", "Pandas", "Matplotlib", "Seaborn"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "What does CSV stand for?",
+      options: ["Computer Separated Values", "Comma Separated Values", "Code Separated Values", "Character Separated Values"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "Which function is used to read CSV files in pandas?",
+      options: ["read_csv()", "load_csv()", "import_csv()", "open_csv()"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which library is used for data visualization in Python?",
+      options: ["Pandas", "NumPy", "Matplotlib", "Scikit-learn"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "What is the first step in data analysis?",
+      options: ["Data modeling", "Data collection", "Data visualization", "Data cleaning"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "Which method is used to handle missing values in pandas?",
+      options: ["fillna()", "dropna()", "isnull()", "All of the above"],
+      answer: 3,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the purpose of the groupby() function in pandas?",
+      options: ["Sort data", "Filter data", "Aggregate data by groups", "Merge datasets"],
+      answer: 2,
+      difficulty: "medium"
+    },
+    {
+      question: "Which statistical measure is least affected by outliers?",
+      options: ["Mean", "Median", "Mode", "Standard deviation"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the difference between correlation and causation?",
+      options: ["No difference", "Correlation implies causation", "Correlation shows relationship, causation shows cause-effect", "Causation is weaker than correlation"],
+      answer: 2,
+      difficulty: "medium"
+    },
+    {
+      question: "Which plot is best for showing distribution of a single variable?",
+      options: ["Scatter plot", "Histogram", "Line plot", "Bar plot"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the Central Limit Theorem?",
+      options: ["Sample means approach normal distribution", "All data follows normal distribution", "Larger samples are always better", "Central values are most important"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which technique is used for dimensionality reduction?",
+      options: ["PCA", "t-SNE", "UMAP", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the purpose of cross-validation in machine learning?",
+      options: ["Data cleaning", "Model evaluation", "Feature selection", "Data visualization"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which statistical test is used to compare means of two groups?",
+      options: ["Chi-square test", "T-test", "ANOVA", "Regression"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the curse of dimensionality?",
+      options: ["Too many features make analysis difficult", "Not enough data", "Complex algorithms", "Slow processing"],
+      answer: 0,
+      difficulty: "hard"
+    }
+  ],
+  "Foundation of AI with Python": [
+    // Easy Questions
+    {
+      question: "What does AI stand for?",
+      options: ["Artificial Intelligence", "Automatic Intelligence", "Advanced Intelligence", "Automated Intelligence"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which Python library is commonly used for machine learning?",
+      options: ["Pandas", "NumPy", "Scikit-learn", "Matplotlib"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "What is the main goal of machine learning?",
+      options: ["Replace humans", "Learn patterns from data", "Create robots", "Process text"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "Which type of AI can perform any intellectual task that humans can do?",
+      options: ["Narrow AI", "General AI", "Super AI", "Weak AI"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "What is a neural network inspired by?",
+      options: ["Computer circuits", "Human brain", "Mathematical formulas", "Programming languages"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "What is the difference between supervised and unsupervised learning?",
+      options: ["Supervised uses labeled data", "Unsupervised uses labeled data", "No difference", "Both use unlabeled data"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    {
+      question: "Which algorithm is used for classification problems?",
+      options: ["K-means", "Linear regression", "Decision tree", "PCA"],
+      answer: 2,
+      difficulty: "medium"
+    },
+    {
+      question: "What is overfitting in machine learning?",
+      options: ["Model performs well on training data but poorly on new data", "Model performs poorly on all data", "Model is too simple", "Model takes too long to train"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    {
+      question: "Which technique is used to prevent overfitting?",
+      options: ["Cross-validation", "Regularization", "Early stopping", "All of the above"],
+      answer: 3,
+      difficulty: "medium"
+    },
+    {
+      question: "What is feature engineering?",
+      options: ["Creating new features from existing data", "Removing features", "Visualizing features", "Storing features"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the vanishing gradient problem in deep learning?",
+      options: ["Gradients become too small in deep networks", "Gradients become too large", "No gradients are computed", "Gradients are negative"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which activation function helps solve the vanishing gradient problem?",
+      options: ["Sigmoid", "Tanh", "ReLU", "Linear"],
+      answer: 2,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the purpose of batch normalization?",
+      options: ["Normalize input data", "Stabilize training", "Reduce overfitting", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "Which technique is used for handling imbalanced datasets?",
+      options: ["SMOTE", "Random oversampling", "Cost-sensitive learning", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "What is transfer learning?",
+      options: ["Transferring data between systems", "Using pre-trained models for new tasks", "Moving models to production", "Sharing models between teams"],
+      answer: 1,
+      difficulty: "hard"
+    }
+  ],
+  "Professional Digital Marketing": [
+    // Easy Questions
+    {
+      question: "What does SEO stand for?",
+      options: ["Search Engine Optimization", "Social Engine Optimization", "Secure Engine Optimization", "Simple Engine Optimization"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which platform is primarily used for professional networking?",
+      options: ["Facebook", "Instagram", "LinkedIn", "TikTok"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "What is the main purpose of content marketing?",
+      options: ["Direct sales", "Provide valuable content to attract customers", "Increase website traffic", "Improve SEO"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "Which metric measures email marketing success?",
+      options: ["Open rate", "Click-through rate", "Conversion rate", "All of the above"],
+      answer: 3,
+      difficulty: "easy"
+    },
+    {
+      question: "What is a call-to-action (CTA)?",
+      options: ["A phone number", "A prompt to encourage user action", "A website link", "A marketing budget"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "What is the difference between reach and impressions?",
+      options: ["No difference", "Reach is unique users, impressions are total views", "Impressions are unique users, reach is total views", "Both measure the same thing"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which Google Ads bidding strategy focuses on conversions?",
+      options: ["Manual CPC", "Target CPA", "Maximize clicks", "Target impression share"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is A/B testing in digital marketing?",
+      options: ["Testing two different versions", "Testing with two audiences", "Testing on two platforms", "Testing twice a day"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    {
+      question: "Which social media metric indicates engagement quality?",
+      options: ["Followers", "Likes", "Comments and shares", "Impressions"],
+      answer: 2,
+      difficulty: "medium"
+    },
+    {
+      question: "What is marketing automation?",
+      options: ["Using software to automate marketing tasks", "Automatic posting", "AI-generated content", "Robotic marketing"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is attribution modeling in digital marketing?",
+      options: ["Assigning credit to touchpoints in customer journey", "Creating marketing models", "Attributing costs to campaigns", "Modeling customer behavior"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which advanced Facebook Ads feature uses machine learning?",
+      options: ["Lookalike audiences", "Custom audiences", "Saved audiences", "Location targeting"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "What is programmatic advertising?",
+      options: ["Manual ad buying", "Automated ad buying using algorithms", "Programming ads", "Scheduled advertising"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which technique improves email deliverability?",
+      options: ["List segmentation", "Sender reputation", "Authentication protocols", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the customer lifetime value (CLV) formula?",
+      options: ["Average order value × Purchase frequency × Customer lifespan", "Total revenue ÷ Number of customers", "Monthly revenue × 12", "Conversion rate × Average order value"],
+      answer: 0,
+      difficulty: "hard"
+    }
+  ],
+  "Diploma in Computer": [
+    // Easy Questions
+    {
+      question: "Which software is used for creating spreadsheets?",
+      options: ["Microsoft Word", "Microsoft Excel", "Adobe Photoshop", "Google Chrome"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "What is the shortcut for copying text in Windows?",
+      options: ["Ctrl+V", "Ctrl+C", "Ctrl+X", "Ctrl+Z"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "Which component is the brain of a computer?",
+      options: ["RAM", "Hard Drive", "CPU", "Monitor"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "What does RAM stand for?",
+      options: ["Random Access Memory", "Read Access Memory", "Rapid Access Memory", "Real Access Memory"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which device is used for input?",
+      options: ["Monitor", "Printer", "Keyboard", "Speaker"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "What is the difference between system software and application software?",
+      options: ["No difference", "System software manages hardware, application software performs specific tasks", "Application software manages hardware", "Both are the same"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which Excel function is used to find the sum of a range?",
+      options: ["SUM()", "ADD()", "TOTAL()", "COUNT()"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the purpose of an operating system?",
+      options: ["Create documents", "Manage hardware and software resources", "Browse internet", "Play games"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which type of storage is volatile?",
+      options: ["Hard Drive", "SSD", "RAM", "DVD"],
+      answer: 2,
+      difficulty: "medium"
+    },
+    {
+      question: "What is a database?",
+      options: ["A collection of programs", "A collection of organized data", "A type of software", "A computer component"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the difference between IPv4 and IPv6?",
+      options: ["IPv6 has more addresses", "IPv4 is newer", "No difference", "IPv6 is slower"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which protocol is used for secure file transfer?",
+      options: ["HTTP", "FTP", "SFTP", "SMTP"],
+      answer: 2,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the purpose of a compiler?",
+      options: ["Execute programs", "Translate source code to machine code", "Debug programs", "Manage memory"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which sorting algorithm has the best average time complexity?",
+      options: ["Bubble Sort", "Merge Sort", "Selection Sort", "Insertion Sort"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the OSI model?",
+      options: ["Operating System Interface", "Open Systems Interconnection", "Optical System Integration", "Online System Interface"],
+      answer: 1,
+      difficulty: "hard"
+    }
+  ],
+  "UI/UX Design": [
+    // Easy Questions
+    {
+      question: "What does UI stand for?",
+      options: ["User Interface", "User Interaction", "Unified Interface", "Universal Input"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "What does UX stand for?",
+      options: ["User Experience", "Universal Experience", "User Extension", "Unique Experience"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which tool is commonly used for UI design?",
+      options: ["Figma", "Excel", "Word", "PowerPoint"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "What is a wireframe?",
+      options: ["A type of wire", "A basic structural blueprint of a webpage", "A design pattern", "A programming language"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "Which design principle focuses on visual hierarchy?",
+      options: ["Contrast", "Alignment", "Repetition", "Proximity"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "What is the difference between UX and UI design?",
+      options: ["No difference", "UX focuses on user experience, UI focuses on visual interface", "UI focuses on user experience, UX focuses on visual interface", "Both are the same"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which is a UX research method?",
+      options: ["User interviews", "Usability testing", "Surveys", "All of the above"],
+      answer: 3,
+      difficulty: "medium"
+    },
+    {
+      question: "What is a user persona?",
+      options: ["A real user", "A fictional character representing target users", "A design template", "A testing method"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which color scheme uses colors opposite on the color wheel?",
+      options: ["Monochromatic", "Analogous", "Complementary", "Triadic"],
+      answer: 2,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the F-pattern in web design?",
+      options: ["A layout pattern", "How users typically scan web pages", "A color scheme", "A font family"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the difference between atomic design and component-based design?",
+      options: ["Atomic design breaks down to smallest elements", "Component-based is newer", "No difference", "Atomic design is only for mobile"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which accessibility standard should be followed for web design?",
+      options: ["WCAG", "HTML5", "CSS3", "Bootstrap"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the Nielsen's 10 Usability Heuristics?",
+      options: ["10 design principles for user interfaces", "10 color rules", "10 typography rules", "10 testing methods"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which metric measures task completion efficiency?",
+      options: ["Time on task", "Error rate", "Success rate", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "What is progressive disclosure in UX design?",
+      options: ["Showing all information at once", "Gradually revealing information", "Hiding important information", "Using progressive web apps"],
+      answer: 1,
+      difficulty: "hard"
+    }
+  ],
+  "Basic Digital Marketing": [
+    // Easy Questions
+    {
+      question: "What does SEO stand for?",
+      options: ["Search Engine Optimization", "Social Engagement Online", "Secure Email Option", "Simple Event Organizer"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "Which platform is primarily used for professional networking?",
+      options: ["Facebook", "Instagram", "LinkedIn", "Snapchat"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "What is a common metric to measure email marketing success?",
+      options: ["Open Rate", "Bounce Rate", "Click Rate", "All of the above"],
+      answer: 3,
+      difficulty: "easy"
+    },
+    {
+      question: "Which social media platform is best for visual content?",
+      options: ["Twitter", "LinkedIn", "Instagram", "Reddit"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    {
+      question: "What is content marketing?",
+      options: ["Selling products directly", "Creating valuable content to attract customers", "Buying advertisements", "Email marketing"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "What is the difference between organic and paid reach?",
+      options: ["No difference", "Organic is free, paid requires payment", "Paid is free, organic requires payment", "Both cost the same"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which Google tool is used for keyword research?",
+      options: ["Google Analytics", "Google Ads", "Google Keyword Planner", "Google Search Console"],
+      answer: 2,
+      difficulty: "medium"
+    },
+    {
+      question: "What is a conversion in digital marketing?",
+      options: ["Changing platforms", "Desired action taken by user", "Converting files", "Changing strategies"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which social media metric indicates engagement?",
+      options: ["Followers", "Likes, comments, shares", "Impressions", "Reach"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is the sales funnel?",
+      options: ["A physical funnel", "Customer journey from awareness to purchase", "A sales technique", "A marketing budget"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the difference between impressions and reach?",
+      options: ["Impressions are unique users, reach is total views", "Reach is unique users, impressions are total views", "No difference", "Both measure conversion"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which technique improves email deliverability?",
+      options: ["Sender reputation", "List hygiene", "Authentication", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "What is retargeting in digital advertising?",
+      options: ["Targeting new customers", "Targeting previous website visitors", "Targeting competitors", "Targeting specific demographics"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "Which analytics metric shows website engagement?",
+      options: ["Bounce rate", "Time on site", "Pages per session", "All of the above"],
+      answer: 3,
+      difficulty: "hard"
+    },
+    {
+      question: "What is marketing automation?",
+      options: ["Manual marketing", "Software-driven marketing processes", "Automatic posting", "Robot marketing"],
+      answer: 1,
+      difficulty: "hard"
+    }
+  ],
+  "Social Media Marketing": [
+    // Easy Questions
+    {
+      question: "Which platform is popular for business networking?",
+      options: ["LinkedIn", "Instagram", "Snapchat", "TikTok"],
+      answer: 0,
+      difficulty: "easy"
+    },
+    {
+      question: "What is the character limit for Twitter posts?",
+      options: ["140", "280", "500", "1000"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "Which content type performs best on Instagram?",
+      options: ["Text posts", "Photos and videos", "Links", "Polls"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "What is a hashtag used for?",
+      options: ["Decoration", "Categorizing content", "Counting posts", "Adding colors"],
+      answer: 1,
+      difficulty: "easy"
+    },
+    {
+      question: "Which platform is owned by Meta?",
+      options: ["Twitter", "LinkedIn", "Facebook", "YouTube"],
+      answer: 2,
+      difficulty: "easy"
+    },
+    // Medium Questions
+    {
+      question: "What is the best time to post on social media?",
+      options: ["Always the same time", "Depends on audience and platform", "Only during business hours", "Late at night"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which social media metric indicates reach?",
+      options: ["Likes", "Impressions", "Comments", "Shares"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "What is user-generated content (UGC)?",
+      options: ["Content created by the brand", "Content created by users about the brand", "Paid content", "Stock photos"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    {
+      question: "Which tool is used for social media scheduling?",
+      options: ["Buffer", "Photoshop", "Excel", "Word"],
+      answer: 0,
+      difficulty: "medium"
+    },
+    {
+      question: "What is social listening?",
+      options: ["Listening to music", "Monitoring mentions and conversations", "Audio content", "Podcast creation"],
+      answer: 1,
+      difficulty: "medium"
+    },
+    // Hard Questions
+    {
+      question: "What is the difference between organic and paid social media?",
+      options: ["Organic is free content, paid is boosted/advertised content", "No difference", "Organic is better quality", "Paid is always more effective"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which Facebook ad objective is best for brand awareness?",
+      options: ["Conversions", "Traffic", "Reach", "Engagement"],
+      answer: 2,
+      difficulty: "hard"
+    },
+    {
+      question: "What is the ideal engagement rate for Instagram?",
+      options: ["1-3%", "5-10%", "15-20%", "Above 25%"],
+      answer: 0,
+      difficulty: "hard"
+    },
+    {
+      question: "Which analytics metric shows content virality?",
+      options: ["Reach", "Shares/Amplification rate", "Likes", "Comments"],
+      answer: 1,
+      difficulty: "hard"
+    },
+    {
+      question: "What is social commerce?",
+      options: ["Social media marketing", "Selling directly through social platforms", "Community management", "Influencer marketing"],
+      answer: 1,
+      difficulty: "hard"
+    }
+  ]
+}; 

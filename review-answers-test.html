@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Answers Test</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="https://unpkg.com/primeicons@6.0.1/primeicons.js"></script>
+    <link href="https://unpkg.com/primeicons@6.0.1/primeicons.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .test-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .test-results {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .action-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: rgba(59, 130, 246, 0.2);
+            color: #3b82f6;
+            margin-right: 1rem;
+        }
+        
+        .action-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            padding: 1rem;
+        }
+        
+        .modal-content {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 4xl;
+            max-height: 90vh;
+            overflow-y: auto;
+            width: 100%;
+            color: #1f2937;
+        }
+        
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #6b7280;
+        }
+        
+        .close-btn:hover {
+            color: #1f2937;
+        }
+        
+        .question-item {
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .question-header {
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .question-number {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        
+        .question-number.correct {
+            background: #10b981;
+        }
+        
+        .question-number.incorrect {
+            background: #ef4444;
+        }
+        
+        .question-text {
+            flex: 1;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .option-item {
+            padding: 0.75rem;
+            border-radius: 8px;
+            margin-bottom: 0.5rem;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .option-item.correct {
+            background: #dcfce7;
+            border-color: #10b981;
+        }
+        
+        .option-item.incorrect {
+            background: #fef2f2;
+            border-color: #ef4444;
+        }
+        
+        .option-item.neutral {
+            background: #f9fafb;
+            border-color: #e5e7eb;
+        }
+        
+        .option-content {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .difficulty-badge {
+            padding: 0.25rem 0.5rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            margin-right: 1rem;
+        }
+        
+        .difficulty-easy {
+            background: #dcfce7;
+            color: #166534;
+        }
+        
+        .difficulty-medium {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        
+        .difficulty-hard {
+            background: #fef2f2;
+            color: #991b1b;
+        }
+        
+        .pi {
+            font-size: 1rem;
+        }
+        
+        .pi-check {
+            color: #10b981;
+        }
+        
+        .pi-times {
+            color: #ef4444;
+        }
+        
+        .pi-eye {
+            color: #3b82f6;
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <div class="test-container">
+            <h1>Review Answers Functionality Test</h1>
+            <p>This demonstrates how the Review Answers feature works in the CombinedExam component.</p>
+            
+            <div class="test-results">
+                <h3>Sample Quiz Results</h3>
+                <p><strong>Score:</strong> 75% (3/4 correct)</p>
+                <p><strong>Time:</strong> 5:30</p>
+                <p><strong>Status:</strong> <span style="color: #10b981;">Passed</span></p>
+            </div>
+            
+            <button @click="showAnswerReview" class="action-btn">
+                <i class="pi pi-eye"></i>
+                Review Answers
+            </button>
+            
+            <!-- Answer Review Modal -->
+            <div v-if="showReviewModal" class="modal-overlay" @click="closeReviewModal">
+                <div class="modal-content" @click.stop>
+                    <div class="modal-header">
+                        <h2>Quiz Answer Review</h2>
+                        <button @click="closeReviewModal" class="close-btn">&times;</button>
+                    </div>
+                    
+                    <div class="questions-container">
+                        <div v-for="(question, index) in sampleQuestions" :key="index" class="question-item">
+                            <div class="question-header">
+                                <div class="question-number" :class="question.isCorrect ? 'correct' : 'incorrect'">
+                                    {{ index + 1 }}
+                                </div>
+                                <div class="question-text">{{ question.question }}</div>
+                            </div>
+                            
+                            <div class="options-container">
+                                <div v-for="(option, optionIndex) in question.options" :key="optionIndex" 
+                                     class="option-item"
+                                     :class="{
+                                         'correct': optionIndex === question.correctAnswer,
+                                         'incorrect': optionIndex === question.userAnswer && optionIndex !== question.correctAnswer,
+                                         'neutral': optionIndex !== question.correctAnswer && optionIndex !== question.userAnswer
+                                     }">
+                                    <div class="option-content">
+                                        <i v-if="optionIndex === question.correctAnswer" class="pi pi-check"></i>
+                                        <i v-else-if="optionIndex === question.userAnswer" class="pi pi-times"></i>
+                                        <span>{{ option }}</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="question-meta" style="margin-top: 1rem; display: flex; align-items: center;">
+                                <span class="difficulty-badge" :class="'difficulty-' + question.difficulty">
+                                    {{ question.difficulty.charAt(0).toUpperCase() + question.difficulty.slice(1) }}
+                                </span>
+                                <span style="color: #6b7280; font-size: 0.875rem;">
+                                    Points: {{ getQuestionPoints(question.difficulty) }}
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 2rem; display: flex; justify-content: end; gap: 1rem;">
+                        <button @click="closeReviewModal" style="padding: 0.5rem 1rem; background: #e5e7eb; color: #374151; border: none; border-radius: 8px; cursor: pointer;">
+                            Close
+                        </button>
+                        <button style="padding: 0.5rem 1rem; background: #3b82f6; color: white; border: none; border-radius: 8px; cursor: pointer;">
+                            Retry Exam
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const { createApp } = Vue;
+        
+        createApp({
+            data() {
+                return {
+                    showReviewModal: false,
+                    sampleQuestions: [
+                        {
+                            question: "What is the capital of France?",
+                            options: ["London", "Berlin", "Paris", "Madrid"],
+                            correctAnswer: 2,
+                            userAnswer: 2,
+                            isCorrect: true,
+                            difficulty: "easy"
+                        },
+                        {
+                            question: "Which programming language is known for web development?",
+                            options: ["Java", "JavaScript", "Python", "C++"],
+                            correctAnswer: 1,
+                            userAnswer: 0,
+                            isCorrect: false,
+                            difficulty: "medium"
+                        },
+                        {
+                            question: "What does HTML stand for?",
+                            options: ["HyperText Markup Language", "High Tech Modern Language", "Home Tool Markup Language", "Hyperlink Text Markup Language"],
+                            correctAnswer: 0,
+                            userAnswer: 0,
+                            isCorrect: true,
+                            difficulty: "easy"
+                        },
+                        {
+                            question: "Which design pattern is commonly used in Vue.js?",
+                            options: ["Singleton", "Observer", "Factory", "MVVM"],
+                            correctAnswer: 3,
+                            userAnswer: 3,
+                            isCorrect: true,
+                            difficulty: "hard"
+                        }
+                    ]
+                }
+            },
+            methods: {
+                showAnswerReview() {
+                    this.showReviewModal = true;
+                },
+                closeReviewModal() {
+                    this.showReviewModal = false;
+                },
+                getQuestionPoints(difficulty) {
+                    const points = {
+                        easy: 1,
+                        medium: 2,
+                        hard: 3
+                    };
+                    return points[difficulty] || 1;
+                }
+            }
+        }).mount('#app');
+    </script>
+</body>
+</html>
